@@ -39,9 +39,9 @@ int main(void) {
     for (int i = 0; i < m; i++) {
         int col = binary_search(matrix[i], n, x);
         if (col != -1) {
-            printf("Рядок %d: знайдено на позиції (%d, %d)\n", i, i, col);
+            printf("Row %d: found on position (%d, %d)\n", i, i, col);
         } else {
-            printf("Рядок %d: не знайдено\n", i);
+            printf("Row %d: not found\n", i);
         }
     }
 
